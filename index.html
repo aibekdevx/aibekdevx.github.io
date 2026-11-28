@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aibek Shynazbek</title>
-<meta name="description" content="Aibek Shynazbek, backend engineer (Java / Kotlin) building fintech systems: bank payment ingestion, loan origination, debt collection.">
+<meta name="description" content="Aibek Shynazbek, backend engineer (Python / Java / Kotlin) building payments, lending and live products end to end: backend, infrastructure, reliability.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -298,7 +298,7 @@
   <aside class="rail">
     <div>
       <div class="name">Aibek<br>Shynazbek</div>
-      <p class="role"><b>Backend Engineer</b> · Java / Kotlin<br>Payments, lending, fintech integrations</p>
+      <p class="role"><b>Backend Engineer</b> · Python / Java / Kotlin<br>Payments, platforms, infrastructure</p>
     </div>
 
     <div class="mode">
@@ -338,16 +338,16 @@
 
   <main class="main">
     <section class="hero" id="top">
-      <h1>I write backend for <em>lending and payments</em>. Java, Kotlin, three years in production.</h1>
-      <p class="lede">Most of my work is integrations: banks, credit bureaus, dealer marketplaces, a loan pipeline in between. Spring Boot, Kafka, PostgreSQL, Camunda. I spend a lot of time on the boring parts, like making sure a payment is never counted twice and a service says it is broken before a customer does.</p>
+      <h1>I build backend and infrastructure for <em>payments and live products</em>. Three years in production; the language is a tool.</h1>
+      <p class="lede">Most of my work is integrations and the platforms under them: banks, credit bureaus, payments, plus two products I run end to end. Python, Java and Kotlin; PostgreSQL, Kafka, Docker, GitLab CI, Linux. I spend a lot of time on the boring parts, like making sure a payment is never counted twice and a service says it is broken before a customer does.</p>
 
       <div class="health mono" aria-label="Health check style summary">
         <div class="req"><span><b>GET</b> /health</span><span>200 OK · <span id="latency">12 ms</span></span></div>
 <pre>{
   <span class="k">"status"</span>: <span class="up">"UP"</span>,
-  <span class="k">"role"</span>: <span class="s">"Backend Engineer · Java / Kotlin"</span>,
+  <span class="k">"role"</span>: <span class="s">"Backend Engineer · Python / Java / Kotlin"</span>,
   <span class="k">"experience"</span>: <span class="s">"3+ years"</span>,
-  <span class="k">"open_to"</span>: [<span class="s">"backend"</span>, <span class="s">"full-stack (Java + React)"</span>],
+  <span class="k">"open_to"</span>: [<span class="s">"backend"</span>, <span class="s">"platform / infrastructure"</span>, <span class="s">"full-stack"</span>],
   <span class="k">"location"</span>: <span class="s">"Milan, Italy · Almaty, Kazakhstan · remote"</span>,
   <span class="k">"languages"</span>: [<span class="s">"en:C1"</span>, <span class="s">"ru:C2"</span>, <span class="s">"kk:native"</span>],
   <span class="k">"contact"</span>: <span class="s">"t.me/aakkuliyev"</span><span class="cursor"></span>
@@ -450,9 +450,26 @@
         <div class="row">
           <div class="lane"><span class="dot"></span></div>
           <div class="entry">
+            <div class="meta"><span class="hash">side/platform</span><span>Oct 2026 – present</span></div>
+            <h3>Founder &amp; Engineer <small>· Unigate, study-abroad platform (unigate.tech)</small></h3>
+            <p class="stack">Java 21 · Spring Boot 4 · React 19 · Flutter · PostgreSQL · Python · Docker · GitLab CI · nginx</p>
+            <ul class="recruiter-only">
+              <li>Run a live platform for a study-abroad agency end to end: web cabinet, mobile app and backend, used by staff and students.</li>
+              <li>Own the infrastructure: Linux VPS, Docker Compose, nginx + TLS, encrypted storage and encrypted backups, CI/CD with automatic deploys.</li>
+            </ul>
+            <ul class="lead-only">
+              <li>Load-tested with k6 (ramp and stress profiles) while sampling CPU, RAM, swap and Postgres connections; tuned JVM heap, Hikari pool and Postgres memory from the results.</li>
+              <li>Encrypted at rest: S3 files and Postgres on a LUKS volume; age-encrypted nightly backups with the private key kept off the server.</li>
+              <li>Python tooling: API smoke tests, data seeding for QA, ops and migration scripts. Login codes via a Telegram bot, rate limits and 2FA for staff.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="row">
+          <div class="lane"><span class="dot"></span></div>
+          <div class="entry">
             <div class="meta"><span class="hash">side/marketplace</span><span>Jul 2025 – present</span></div>
             <h3>Lead Backend Engineer <small>· marketplace startup (contract)</small></h3>
-            <p class="stack">Java 17 · Spring Boot 3.5 · PostgreSQL 16 · Docker · GitLab CI · Kaspi Pay</p>
+            <p class="stack">Java 17 · Spring Boot 3.5 · PostgreSQL 16 · Docker · GitLab CI · Grafana / Loki · Kaspi Pay</p>
             <ul class="recruiter-only">
               <li>Led the backend of a childcare marketplace (parents ↔ nannies) from zero to production launch, working directly with the founder.</li>
               <li>Designed the architecture and wrote ~86% of the code: 116 REST endpoints, Kaspi payments, ~200 tests.</li>
@@ -655,20 +672,22 @@ NightProcessingWorker  <span class="c">← catch-up for missed days</span></pre>
     <section id="stack">
       <div class="sec-head"><div><div class="eyebrow">Tools</div><h2>Stack</h2></div></div>
       <div class="stack-grid">
-        <div class="stack-cell"><div class="eyebrow">Languages</div><p>Java 8 / 17 / 21, Kotlin, SQL, Bash</p></div>
+        <div class="stack-cell"><div class="eyebrow">Languages</div><p>Python, Java 8 / 17 / 21, Kotlin, SQL, Bash</p></div>
+        <div class="stack-cell"><div class="eyebrow">Python</div><p>Internal tooling and automation, API test scripts, pandas, NumPy, pytest</p></div>
         <div class="stack-cell"><div class="eyebrow">Frameworks</div><p>Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, Camunda BPM</p></div>
         <div class="stack-cell"><div class="eyebrow">Data</div><p>PostgreSQL, MongoDB, Redis, Flyway / Liquibase, Hibernate Envers</p></div>
         <div class="stack-cell"><div class="eyebrow">Messaging &amp; caching</div><p>Apache Kafka, RabbitMQ, Redis, Caffeine</p></div>
         <div class="stack-cell"><div class="eyebrow">Reliability</div><p>Resilience4j, DLQ and retry design, idempotency, scheduled jobs, health-check design</p></div>
-        <div class="stack-cell"><div class="eyebrow">Testing</div><p>JUnit, Mockito, Testcontainers, Gatling</p></div>
-        <div class="stack-cell"><div class="eyebrow">Tooling &amp; DevOps</div><p>Docker, Git, GitLab CI/CD, Gradle, Maven, OpenAPI / Swagger</p></div>
-        <div class="stack-cell"><div class="eyebrow">Cloud, monitoring, frontend</div><p>AWS (EC2, S3, RDS), Grafana, Zabbix · React, TypeScript</p></div>
+        <div class="stack-cell"><div class="eyebrow">Testing</div><p>JUnit, Mockito, Testcontainers, pytest, Gatling, k6</p></div>
+        <div class="stack-cell"><div class="eyebrow">Tooling &amp; DevOps</div><p>Docker, Docker Compose, Linux, nginx / TLS, Git, GitLab CI/CD, Gradle, Maven, OpenAPI / Swagger</p></div>
+        <div class="stack-cell"><div class="eyebrow">Cloud, monitoring, frontend</div><p>AWS (EC2, S3, RDS, IAM), Grafana, Loki, Zabbix · React, TypeScript</p></div>
       </div>
     </section>
 
     <section id="edu">
       <div class="sec-head"><div><div class="eyebrow">Education, certificates, languages</div><h2>Education</h2></div></div>
       <div class="edu">
+        <div class="item"><b>MSc in Data Science for Economics and Health</b><span>University of Milan (Università degli Studi di Milano) · 2026 – 2028</span></div>
         <div class="item"><b>BSc in Software Engineering</b><span>International Information Technology University (IITU) · 2021 – 2025</span></div>
         <div class="item"><b>AWS Developer – Associate</b><span>Amazon Web Services · 2026 – 2029</span></div>
         <div class="item"><b>React Developer Qualification</b><span>DataArt internal certification · 2026</span></div>
