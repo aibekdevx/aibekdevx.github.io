@@ -330,7 +330,7 @@
     <nav class="nav" aria-label="Sections">
       <div class="eyebrow">On this page</div>
       <a href="#log">Experience <span>git log</span></a>
-      <a href="#cases">Projects <span>4</span></a>
+      <a href="#cases">Projects <span>6</span></a>
       <a href="#stack">Stack</a>
       <a href="#edu">Education</a>
     </nav>
@@ -450,43 +450,6 @@
         <div class="row">
           <div class="lane"><span class="dot"></span></div>
           <div class="entry">
-            <div class="meta"><span class="hash">product/unigate</span><span>Oct 2026 – present</span></div>
-            <h3>Lead Software Engineer <small>· Unigate, study-abroad platform (<a href="https://unigate.tech" target="_blank" rel="noopener">unigate.tech</a>)</small></h3>
-            <p class="stack">Java 21 · Spring Boot · Spring Modulith · React · TypeScript · Flutter (iOS / Android) · PostgreSQL · Docker · GitLab CI/CD · nginx</p>
-            <ul class="recruiter-only">
-              <li>Designed and built a live platform for a study-abroad agency as the lead engineer: modular-monolith backend, React / TypeScript web cabinet, iOS and Android apps in Flutter: the iOS app is live in the <a href="https://apps.apple.com/app/id6825457626" target="_blank" rel="noopener">App Store</a>, the Android app is in closed testing on Google Play. Used daily by staff, students and parents.</li>
-              <li>Role-based access for curators, mentors and department heads, student journeys per country, document management with versions and an audit log.</li>
-              <li>Own the infrastructure: Linux VPS, Docker Compose, nginx + TLS, encrypted storage and encrypted backups, CI/CD with automatic deploys.</li>
-            </ul>
-            <ul class="lead-only">
-              <li>Load-tested with k6 (ramp and stress profiles) while sampling CPU, RAM, swap and Postgres connections; tuned JVM heap, Hikari pool and Postgres memory from the results.</li>
-              <li>Encrypted at rest: S3 files and Postgres on a LUKS volume; age-encrypted nightly backups with the private key kept off the server.</li>
-              <li>Python tooling: API smoke tests, data seeding for QA, ops and migration scripts. Login codes via a Telegram bot, rate limits and 2FA for staff.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="row">
-          <div class="lane"><span class="dot"></span></div>
-          <div class="entry">
-            <div class="meta"><span class="hash">product/apatay</span><span>Jul 2025 – present</span></div>
-            <h3>Lead Backend Engineer <small>· Apatay, childcare marketplace (<a href="https://apatay.kz" target="_blank" rel="noopener">apatay.kz</a>)</small></h3>
-            <p class="stack">Java 17 · Spring Boot 3.5 · PostgreSQL 16 · Docker · GitLab CI · Grafana / Loki · Kaspi Pay</p>
-            <ul class="recruiter-only">
-              <li>Led the backend of a childcare marketplace (parents ↔ nannies) from zero to production launch, working directly with the founder.</li>
-              <li>Designed the architecture and wrote ~86% of the code: 116 REST endpoints, Kaspi payments, ~200 tests.</li>
-            </ul>
-            <ul class="lead-only">
-              <li>Turned the founder's product requirements into the domain model, API contracts and release plan; regular syncs with the client and the Flutter/Vue developers on scope and trade-offs.</li>
-              <li>116 REST endpoints for two mobile apps and an admin panel: order matching within 5 km, geofenced check-in, wallet, reviews. ~200 tests on Testcontainers.</li>
-              <li>Kaspi payments (invoice + webhook) with idempotency, HMAC checks and row locking; pessimistic locks and partial unique indexes against balance drift and double payouts.</li>
-              <li>GitLab CI → Docker behind nginx/TLS, daily backups, Loki logging. Pre-launch security audit: ~25 P0/P1 fixes in a day.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="row">
-          <div class="lane"><span class="dot"></span></div>
-          <div class="entry">
             <div class="meta"><span class="hash">main</span><span>Nov 2023 – Sep 2025</span></div>
             <h3>Software Engineer <small>· MagnumGO</small></h3>
             <p class="stack">Java 17 · Spring Boot · Hibernate · PostgreSQL · Redis · Docker · Kubernetes</p>
@@ -527,12 +490,54 @@
 
     <section id="cases">
       <div class="sec-head">
-        <div><div class="eyebrow">Projects · names under NDA</div><h2>Projects</h2></div>
+        <div><div class="eyebrow">Own products and client projects</div><h2>Projects</h2></div>
       </div>
-      <p class="lede recruiter-only" style="font-size:15px">No client, bank or partner names, NDA. The numbers are real.</p>
-      <p class="lede lead-only" style="font-size:15px">No client, bank or partner names, NDA. Under each project there are the questions I usually get in interviews, with my answers.</p>
+      <p class="lede recruiter-only" style="font-size:15px">My own products are named. Client projects have no client, bank or partner names because of NDA.</p>
+      <p class="lede lead-only" style="font-size:15px">My own products are named. Client projects have no client, bank or partner names because of NDA. Under each project there are the questions I usually get in interviews, with my answers.</p>
 
       <div class="cases">
+
+        <!-- OWN PRODUCT: UNIGATE -->
+        <article class="case">
+          <header>
+            <div class="kicker"><span class="eyebrow">Own product · Lead engineer</span><span class="chip">Java 21</span><span class="chip">Spring Boot</span><span class="chip">React + TypeScript</span><span class="chip">Flutter iOS / Android</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span></div>
+            <h3>Unigate, study-abroad platform <small>· <a href="https://unigate.tech" target="_blank" rel="noopener">unigate.tech</a> · <a href="https://apps.apple.com/app/id6825457626" target="_blank" rel="noopener">App Store</a></small></h3>
+          </header>
+          <p class="outcome">A platform for a study-abroad agency, used daily by staff, students and parents. <b>I designed and built it end to end and run it in production:</b> a modular-monolith backend in Java and Spring Boot, a React / TypeScript web cabinet, and Flutter apps for iOS and Android. The iOS app is live in the App Store; the Android app is in closed testing on Google Play.</p>
+          <div class="chips recruiter-only">
+            <span class="chip hl">web + iOS + Android</span><span class="chip hl">real users in production</span><span class="chip hl">own infrastructure</span><span class="chip hl">AI-assisted development</span>
+          </div>
+          <div class="deep lead-only">
+            <h4>Details</h4>
+            <ul>
+              <li><b>Product.</b> Role-based access for curators, mentors, department heads and super-admin; student journeys per country; tasks, meetings and payments; document management with versions, replacement and an audit log of every change.</li>
+              <li><b>Infrastructure.</b> Linux VPS, Docker Compose, nginx + TLS, GitLab CI/CD with automatic deploys; S3 files and Postgres on an encrypted volume, age-encrypted nightly backups with the private key kept off the server.</li>
+              <li><b>Performance.</b> Load-tested with k6 (ramp and stress profiles) while sampling CPU, RAM and Postgres connections; tuned JVM heap, Hikari pool and Postgres memory from the results.</li>
+              <li><b>How I work.</b> AI coding agents (Claude Code) in day-to-day development, with code review and automated tests before every merge. Python tooling for API smoke tests, QA data seeding and migrations; login codes via a Telegram bot, rate limits and 2FA for staff.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- OWN PRODUCT: APATAY -->
+        <article class="case">
+          <header>
+            <div class="kicker"><span class="eyebrow">Product · Lead backend engineer</span><span class="chip">Java 17</span><span class="chip">Spring Boot 3.5</span><span class="chip">PostgreSQL 16</span><span class="chip">Kaspi Pay</span><span class="chip">Grafana / Loki</span></div>
+            <h3>Apatay, childcare marketplace <small>· <a href="https://apatay.kz" target="_blank" rel="noopener">apatay.kz</a></small></h3>
+          </header>
+          <p class="outcome">A marketplace that connects parents with nannies. <b>I led the backend from zero to production launch, working directly with the founder:</b> designed the architecture and wrote ~86% of the code, 116 REST endpoints for two mobile apps and an admin panel, Kaspi payments and ~200 tests.</p>
+          <div class="chips recruiter-only">
+            <span class="chip hl">zero to launch</span><span class="chip hl">payments</span><span class="chip hl">two mobile apps</span>
+          </div>
+          <div class="deep lead-only">
+            <h4>Details</h4>
+            <ul>
+              <li>Turned the founder's requirements into the domain model, API contracts and release plan; regular syncs with the Flutter and Vue developers on scope and trade-offs.</li>
+              <li>Order matching within 5 km, geofenced check-in, wallet, reviews. ~200 tests on Testcontainers.</li>
+              <li>Kaspi payments (invoice + webhook) with idempotency, HMAC checks and row locking; pessimistic locks and partial unique indexes against balance drift and double payouts.</li>
+              <li>GitLab CI → Docker behind nginx / TLS, daily backups, Loki logging. Pre-launch security audit: ~25 P0/P1 fixes in a day.</li>
+            </ul>
+          </div>
+        </article>
 
         <!-- CASE 1 -->
         <article class="case">
